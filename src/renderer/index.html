@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src blob: mediastream:; img-src 'self' blob: data:; worker-src 'self' blob:; connect-src 'self' blob:; style-src 'self' 'unsafe-inline'">
+  <title>First Viewer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sim-band" hidden>SIMULATED MODE. These are invented signals, not real people. No camera is on.</div>
+  <main id="app"></main>
+  <div id="sim-mark" hidden aria-hidden="true"></div>
+  <script src="../../dist/renderer.js"></script>
+</body>
+</html>

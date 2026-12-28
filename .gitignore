@@ -1,0 +1,20 @@
+node_modules/
+presage.key
+.env
+.env.*
+sessions/
+shots/
+*.log
+.DS_Store
+dist/
+
+# Viewers' own numbers never belong in a repo
+viewer-*.json
+SIMULATED-viewer-*.json
+
+# Notes for the person who publishes this, not part of the project
+film/
+Record First Viewer.cmd
+SUBMIT.md
+VIDEO_SCRIPT.md
+DEV_POST*.md

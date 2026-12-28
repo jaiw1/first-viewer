@@ -1,0 +1,25 @@
+{
+  "name": "first-viewer",
+  "version": "0.1.0",
+  "description": "Play your reel to a few people who said yes, and get an editor's cut list back.",
+  "private": true,
+  "license": "MIT",
+  "main": "src/main/main.js",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node scripts/build.js && electron .",
+    "simulate": "node scripts/build.js && electron . --simulated",
+    "test": "node --test",
+    "check:sdk": "node scripts/check-sdk.js"
+  },
+  "dependencies": {
+    "@smartspectra/node-sdk": "3.5.0"
+  },
+  "devDependencies": {
+    "electron": "^43.0.0",
+    "esbuild": "^0.25.12"
+  }
+}
